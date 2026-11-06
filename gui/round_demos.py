@@ -43,7 +43,7 @@ BID_SCENES = (
      f"Jeden hráč má povinnosť: hrá aspoň za {MIN_BID} bodov. Každé kolo sa "
      "povinnosť posunie na ďalšieho hráča v smere hry."),
     ("Prihodiť o 10",
-     f"Na rade je hráč po povinnom. Tlačidlom „Dám +{BID_STEP}“ ponúkne "
+     f"Na rade je ďalší hráč v poradí po hráčovi s povinnosťou. Tlačidlom „Dám +{BID_STEP}“ ponúkne "
      f"o {BID_STEP} bodov viac."),
     ("„Dobrý“ — odstúpenie",
      "Kto nechce prihodiť, povie „Dobrý“. Z dražby vypadne a ďalej už nedraží."),
